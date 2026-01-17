@@ -25,7 +25,7 @@ function Footer() {
                 </Link>
                 <Pragraph
                   className={
-                    "!text-[#9E9AB4] lg:!text-base md:!text-sm !text-xs max-w-[440px]"
+                    "!text-[#9E9AB4] lg:!text-base md:!text-sm !text-xs min-[650px]:max-w-[440px]"
                   }
                   title={
                     "Experience the excitement of playing online slot machines from the comfort of your own home. With our huge selection of slot games that have stunning graphics and suspens."
@@ -58,11 +58,11 @@ function Footer() {
                   </div>
                 </div>
               </div>
-              <div className="flex xl:gap-25 lg:gap-17 md:gap-10 gap-5 justify-between max-[650px]:w-full flex-wrap">
+              <div className="flex xl:gap-25 lg:gap-17 md:gap-10 gap-5 justify-between max-[650px]:w-full max-[650px]:flex-wrap">
                 {FooterData.map((section, index) => (
                   <div
                     key={index}
-                    className="flex flex-col lg:gap-[22px] md:gap-[18px] gap-[16px]"
+                    className="flex flex-col lg:gap-[22px] md:gap-[18px] gap-[5px]"
                   >
                     <h3
                       className={
@@ -71,15 +71,14 @@ function Footer() {
                     >
                       {section.title}
                     </h3>
-                    <ul className="flex flex-col lg:gap-5 md:gap-4 gap-3">
+                    <ul className="flex flex-col lg:gap-5 md:gap-3 gap-2">
                       {section.links.map((link, i) => (
                         <li key={i}>
-                          {" "}
                           <Link
                             href={"/"}
                             className="cursor-pointer xl:text-lg lg:text-base md:text-sm text-xs font-normal leading-[150%] text-nowrap text-[#9E9AB4] hover:text-white hover:underline transition duration-500 ease-in-out"
                           >
-                            {link}{" "}
+                            {link}
                           </Link>
                         </li>
                       ))}

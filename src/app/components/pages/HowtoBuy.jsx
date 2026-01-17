@@ -48,7 +48,7 @@ function HowtoBuy() {
             {stepsData.map((step, index) => (
               <div
                 key={index}
-                className="bg-[url('/assets/png/bg-image-2.png')] lg:py-[50px] md:py-[40px] py-[30px] xl:px-[40px] px-8  min-[900px]:w-[33%]"
+                className="bg-[url('/assets/png/bg-image-2.png')] lg:py-[50px] md:py-[40px] py-[30px] xl:px-[40px] px-8  min-[900px]:w-[33%] min-[450px]:w-[60%]"
                 style={{ backgroundSize: "100% 100%" }}
               >
                 {step.icon && (

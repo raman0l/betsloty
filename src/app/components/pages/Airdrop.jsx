@@ -44,11 +44,11 @@ function Airdrop() {
               />
             </div>
             <div>
-              <div className="flex flex-col min-[900px]:flex-row lg:gap-6 md:gap-4 gap-3 w-full justify-between">
+              <div className="flex flex-col min-[900px]:flex-row lg:gap-6 md:gap-4 gap-3 w-full justify-center">
                 {airdropData.map((item, index) => (
                   <div
                     key={index}
-                    className="bg-[url('/assets/png/bg-image.png')] flex flex-col lg:gap-5 md:gap-4 gap-3 py-[30px_23px] lg:px-[40px_20px] px-[30px_20px] min-[900px]:max-w-[582px] w-full"
+                    className="bg-[url('/assets/png/bg-image.png')] flex flex-col lg:gap-5 md:gap-4 gap-3 py-[30px_23px] lg:px-[40px_20px] px-[30px_20px] min-[900px]:max-w-[582px] max-w-[400px] mx-auto"
                     style={{ backgroundSize: "100% 100%" }}
                   >
                     <h3 className="lg:text-[25px] md:text-xl text-lg  font-bold leading-[150%] text-white ff-Alegreya-Sans">

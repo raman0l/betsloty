@@ -40,6 +40,24 @@ export const heroData = [
   {
     image: "/assets/svg/kryptoszene.svg",
   },
+  {
+    image: "/assets/svg/coinspeaker.svg",
+  },
+  {
+    image: "/assets/svg/cointelegraph.svg",
+  },
+  {
+    image: "/assets/svg/cryptonaute.svg",
+  },
+  {
+    image: "/assets/svg/coincierge.svg",
+  },
+  {
+    image: "/assets/svg/cryptonews.svg",
+  },
+  {
+    image: "/assets/svg/kryptoszene.svg",
+  },
 ];
 export const tokenData = [
   {
@@ -307,63 +325,63 @@ export const phasesData = [
   {
     title: "Phase 1 (Completed) - January 2023",
     points: [
-      "Creating A Business Plan ✅",
-      "Formulating Company in Curacao ✅",
-      "Self Funding of 1M$ ✅",
-      "Company Formulation in Cyprus ✅",
+      "1) Creating A Business Plan ✅",
+      "2) Formulating Company in Curacao ✅",
+      "3) Self Funding of 1M$ ✅",
+      "4) Company Formulation in Cyprus ✅",
     ],
   },
   {
     title: "Phase 2 (Completed) - August 2023",
     points: [
-      "Platform Development ✅",
-      "Sportsbook Integration ✅",
-      "Affiliate Platform development ✅",
-      "Casino Blog and News Platform Development ✅",
-      "Obtaining Curacao License ✅",
+      "1) Platform Development ✅",
+      "2) Sportsbook Integration ✅",
+      "3) Affiliate Platform development ✅",
+      "4) Casino Blog and News Platform Development ✅",
+      "5) Obtaining Curacao License ✅",
     ],
   },
   {
     title: "Phase 3  (Completed) - September 2023",
     points: [
-      "Platform Live for Public",
-      "Massive Marketing",
-      "Reaching 100k Registrations",
-      "Reaching 500k$ Players Deposits",
+      "1) Platform Live for Public",
+      "2) Massive Marketing",
+      "3) Reaching 100k Registrations",
+      "4) Reaching 500k$ Players Deposits",
     ],
   },
   {
     title: "Phase 4 - October 2023 Onwards",
     points: [
-      "Expanding to global markets (Asia, Europe, Latam)",
-      "Token Airdrops",
-      "Reaching 2M+ Registrations",
-      "Reaching 10M$ Players Deposits",
-      "VIP Events for Loyalty players",
+      "1) Expanding to global markets (Asia, Europe, Latam)",
+      "2) Token Airdrops",
+      "3) Reaching 2M+ Registrations",
+      "4) Reaching 10M$ Players Deposits",
+      "5) VIP Events for Loyalty players",
     ],
   },
   {
     title: "Phase 5  - January 2024 onwards",
     points: [
-      "Introducing Crypto reward Token and NFTs",
-      "Influencers & Advisors onboarding",
-      "Casino Staff Recruitments",
-      "Token Initial offering",
-      "Public offering of tokens",
-      "Listing on exchanges",
-      "Token Airdrops",
-      "Reaching 5M$ in Deposits",
-      "Inhouse Payment Processor",
+      "1) Introducing Crypto reward Token and NFTs",
+      "2) Influencers & Advisors onboarding",
+      "3) Casino Staff Recruitments",
+      "4) Token Initial offering",
+      "5) Public offering of tokens",
+      "6) Listing on exchanges",
+      "7) Token Airdrops",
+      "8) Reaching 5M$ in Deposits",
+      "9) Inhouse Payment Processor",
     ],
   },
   {
     title: "Phase 6 - June 2024 Onwards",
     points: [
-      "Introducing in-house games using token",
-      "Inbuilt Crypto Futures and Dex",
-      "Token Burn mechanism",
-      "Reaching 100M$ Players Deposits",
-      "Generating 2M$+ Daily GGR",
+      "1) Introducing in-house games using token",
+      "2) Inbuilt Crypto Futures and Dex",
+      "3) Token Burn mechanism",
+      "4) Reaching 100M$ Players Deposits",
+      "5)  Generating 2M$+ Daily GGR",
     ],
   },
 ];

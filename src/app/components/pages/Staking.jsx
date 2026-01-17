@@ -34,7 +34,7 @@ export default function Staking() {
             {stakingData.map((item, index) => (
               <div
                 key={index}
-                className="bg-[url('/assets/png/bg-image-2.png')] flex flex-col lg:gap-5 md:gap-4 gap-3 border-1 lg:py-[42px] md:py-[30px] py-[25px] xl:px-[40px] px-[20px] min-[900px]:max-w-[376px] w-full"
+                className="bg-[url('/assets/png/bg-image-2.png')] flex flex-col lg:gap-5 md:gap-4 gap-3 border-1 lg:py-[42px] md:py-[30px] py-[25px] xl:px-[40px] px-[30px] min-[900px]:max-w-[376px] max-w-[400px]"
                 style={{ backgroundSize: "100% 100%" }}
               >
                 <h3 className="lg:text-[25px] md:text-xl text-lg  font-bold leading-[150%] text-white ff-Alegreya-Sans">

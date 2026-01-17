@@ -2,7 +2,6 @@
 import React from "react";
 import Heading from "../comman/Heading";
 import Image from "next/image";
-
 import { swiperpData } from "../helper/Helper";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Pagination, Autoplay, Navigation } from "swiper/modules";
@@ -14,7 +13,7 @@ import "swiper/css/pagination";
 function Betting() {
   return (
     <>
-      <div className="bg-[linear-gradient(180deg,#4820BA 0%,#19172F_100%)] bg-darkIndigo xl:py-25 lg:py-20 md:py-15 py-10">
+      <div className="bg-[linear-gradient(170deg,#1A162E_40%,#241850_50%,#1A162E_60%)] bg-darkIndigo xl:py-25 lg:py-20 md:py-15 py-10">
         <div className="max-w-[1284px] xl:px-10 lg:px-8 md:px-6 px-4 mx-auto">
           <div className="flex flex-col lg:gap-5 md:gap-4 gap-3 xl:mb-15 lg:mb-12 md:mb-8 mb-6">
             <div className="flex flex-col gap-2">
@@ -43,7 +42,7 @@ function Betting() {
             loop={true}
             breakpoints={{
               320: {
-                slidesPerView: 1,
+                slidesPerView: 1.5,
                 spaceBetween: 10,
               },
               400: {
@@ -55,7 +54,7 @@ function Betting() {
                 spaceBetween: 20,
               },
               800: {
-                slidesPerView: 3,
+                slidesPerView: 3.5,
                 spaceBetween: 30,
               },
               1100: {

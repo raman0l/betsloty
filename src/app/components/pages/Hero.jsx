@@ -1,3 +1,4 @@
+"use client";
 import React from "react";
 import Pragraph from "../comman/Pragraph";
 import {
@@ -9,6 +10,12 @@ import {
 } from "../helper/Icon";
 import Image from "next/image";
 import { heroData, phasesData } from "../helper/Helper";
+import { Swiper, SwiperSlide } from "swiper/react";
+import { Pagination, Autoplay, Navigation } from "swiper/modules";
+
+import "swiper/css";
+import "swiper/css/navigation";
+import "swiper/css/pagination";
 
 function Hero() {
   return (
@@ -93,16 +100,14 @@ function Hero() {
                     title={"Final Goal $5,000,000"}
                   />
                 </div>
-                {/* <div className="bg-[#2B2848] rounded-[40px] h-[14px] overflow-hidden">
-                  <div className="bg-[#C2BF28] rounded-[40px] h-[14px] w-[70%]"></div>
-                </div> */}
+
                 <input
                   type="range"
                   id="vol"
                   name="vol"
                   min="0"
                   max="50"
-                  className="accent-[#C2BF28]"
+                  className="accent-[#C2BF28] cursor-pointer"
                 ></input>
                 <div>
                   <Image
@@ -132,7 +137,7 @@ function Hero() {
                 <div className="w-full border border-yellow-400 rounded-md lg:px-4 px-2 lg:py-4 md:py-3 py-2 text-sm font-mono cursor-default flex justify-between">
                   <input
                     className="bg-transparent text-[#9E9AB4] focus:outline-none focus:ring-0 focus:border-none"
-                    value={"0x12848d8ss8ddf.....3id8d8ssf"}
+                    placeholder={"0x12848d8ss8ddf.....3id8d8ssf"}
                   />
                   <CopyIcon />
                 </div>
@@ -168,16 +173,37 @@ function Hero() {
         <div className="border-y-1 border-dashed border-amber-300 lg:py-5 md:py-4 py-3">
           <div className="max-w-[1284px] xl:px-10 lg:px-8 md:px-6 px-4 mx-auto">
             <ul className="flex gap-3 justify-between items-center overflow-scroll [scrollbar-width:none]">
-              {heroData.map((item, index) => (
-                <li key={index}>
-                  <img
-                    src={item.image}
-                    alt={item.name}
-                    className="lg:min-w-[159px] md:min-w-[120px] min-w-[90px]"
-                    width={160}
-                  />
-                </li>
-              ))}
+              <Swiper
+                modules={[Autoplay]}
+                slidesPerView={3}
+                spaceBetween={20}
+                loop={true}
+                autoplay={{
+                  delay: 0,
+                  disableOnInteraction: false,
+                }}
+                speed={4000}
+                breakpoints={{
+                  320: { slidesPerView: 2 },
+                  500: { slidesPerView: 2.5 },
+                  640: { slidesPerView: 3 },
+                  768: { slidesPerView: 4 },
+                  1024: { slidesPerView: 6 },
+                }}
+              >
+                <div>
+                  {heroData.map((item, index) => (
+                    <SwiperSlide key={index}>
+                      <img
+                        src={item.image}
+                        alt={item.name}
+                        className="lg:min-w-[159px] min-w-[120px] mx-auto max-h-12 object-contain"
+                        width={160}
+                      />
+                    </SwiperSlide>
+                  ))}
+                </div>
+              </Swiper>
             </ul>
           </div>
         </div>
